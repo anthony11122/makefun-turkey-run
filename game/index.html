@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wobbles on the Run — A Thanksgiving Escape</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2a1608;
+    overflow: hidden;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  canvas {
+    display: block;
+    box-shadow: 0 0 60px rgba(0,0,0,.55);
+    border-radius: 6px;
+    background: #f7d9a0;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
